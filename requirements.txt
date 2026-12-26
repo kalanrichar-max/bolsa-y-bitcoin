@@ -1,3 +1,4 @@
 streamlit
 plotly
 ta
+finance_data_api
