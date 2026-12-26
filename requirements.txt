@@ -1,4 +1,5 @@
 plotly
 ta
 matplotlib
-financedataapi
+finance_data_api
+
