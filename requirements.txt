@@ -1,0 +1,4 @@
+plotly
+ta
+matplotlib
+finance_data_api
